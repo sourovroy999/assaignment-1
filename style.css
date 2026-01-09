@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: inter;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 50px 10px 80px;
+}
+.features ul{
+    display: flex;
+}
+.features ul li{
+    font-size: 18px;
+    list-style: none;
+    padding: 15px;
+}
+.btn{
+    font-size: 16px;
+    color: white;
+    background-color: #469165;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 16px;
+}
+
+.banner{
+    background-image: url("assets/hero-bg.png");
+    color: white;
+    background-size: cover;
+    height: 674px;
+}
+.banner-content{
+    text-align: center;
+    padding: 100px 120px 134px 120px;
+}
+.banner-btn-1 button{
+    font-size: 16px;
+    background-color: white;
+    color: #469165;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+.banner-content h1{
+    font-size: 74px;
+    line-height: 84px;
+    margin: 15px;
+}
+#highlight{
+    color: #30B868;
+}
+.banner-content p{
+    font-size: 22px;
+    line-height: 35px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.banner-btn{
+    margin-top: 30px;
+}
+.banner-btn-2{
+    font-size: 18px;
+    color: white;
+    background-color: #469165;
+    padding: 15px 25px;
+    margin-right: 5px;
+    align-items: center;
+    border: none;
+    border-radius: 4px;
+}
+.banner-btn-3{
+    font-size: 18px;
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 14px 24px;
+    margin-left: 5px;
+    color: white;
+    background: transparent;
+}
+
+/* main section */
+.main-section{
+    margin: 70px 120px ;
+}
+
+/* notes section */
+.notes{
+    text-align: center;
+    margin-top: 50px;
+}
+.notes p{
+    font-size: 16px;
+    color: grey;
+    margin-top: 20px;
+}
+.first-note h1{
+    font-size: 48px;
+    font-weight: 700;
+}
+.second-notes{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+.box{
+    height: 300px;
+    width: 322px;
+    border: none;
+    border-radius: 4px;
+    margin-top: 35px;
+    box-shadow: 0 -10px 15px  rgb(240, 238, 238);
+    align-items: center;
+}
+.box-content{
+    margin-top: 50px;
+    padding: 20px;
+}
+.box-image img{
+    background-color: tomato;
+    padding: 15px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+.box-content h2{
+    font-size: 24px;
+}
+
+/* second brain section */
+.second-brain{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.second-brain-tips h3{
+    font-size: 16px;
+    line-height: 20px;
+    color: #469165;
+}
+.second-brain-tips h1{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 60px;
+    padding-top: 20px;
+}
+.second-brain-tips p{
+    font-size: 16px;
+    line-height: 20px;
+    color: gray;
+    padding-top: 20px;
+}
+.check{
+    padding-top: 30px;
+}
+.check h4{
+    font-size: 16px;
+    padding: 5px;
+}
+.check h4 i{
+    color: #30B868;
+}
+
+.early-access{
+    background-color: #f7f6f2;
+    height: 384px;
+}
+.early-access-content{
+    text-align: center;
+    padding: 70px 200px;
+}
+.early-access h1{
+    font-size: 48px;
+    font-weight: 700;
+}
+.early-access p{
+    font-size: 16px;
+    line-height: 20px;
+    color: gray;
+    padding-top: 20px;
+}
+.early-access-content .btn{
+    margin-top: 20px;
+}
+
+/* footer section */
+footer{
+    color: white;
+    background-color: #001931;
+    height: 384px;
+}
+.footer-logo{
+    display: flex;
+    justify-content: space-between;
+    padding: 160px 220px 100px 220px;
+}
+.social-media h2{
+    font-size: 20px;
+}
+.social-media .icon {
+    padding-top: 15px;
+}
+.footer-bottom{
+    text-align: center;
+    padding: 0 220px;
+}
+.footer-bottom hr{
+    color: #E5E7EB;
+}
+.footer-bottom p{
+    margin-top: 15px;
+}
+.footer-bottom p i{
+    height: 2px;
+    width: 2px;
+}
